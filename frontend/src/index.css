@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-darkBg: #090d16;
+  --color-darkCard: #111827;
+  --color-darkBorder: #1f2937;
+  --color-darkMuted: #6b7280;
+  --color-devAccent: #3b82f6;
+  --color-devCyan: #06b6d4;
+  --color-devGreen: #10b981;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Fira Code', 'JetBrains Mono', monospace;
+}
+
+body {
+  @apply bg-darkBg text-slate-100 font-sans antialiased selection:bg-devAccent/30 selection:text-white;
+}
+
+/* Custom scrollbars for a premium UI feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
+
+/* Pulse animation adjustments */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
